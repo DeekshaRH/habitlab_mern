@@ -51,63 +51,38 @@ habitlab/
 
 git clone https://github.com/your-username/habitlab.git
 cd habitlab
-2. Setup Backend
 
+### 2. Setup Backend
 cd server
 npm install
-Create a .env file inside server/:
 
-
+### Create a .env file inside server/:
 PORT=5000
 MONGO_URI=your_mongodb_connection_string
 JWT_SECRET=your_secret_key
-Run the backend:
-
-
+### Run the backend:
 npx nodemon server.js
-3. Setup Frontend
 
+### 3. Setup Frontend
 cd ../client
 npm install
 npm start
-🌐 API Endpoints
-Authentication
-POST /api/auth/register → Register a new user
 
+### 🌐 API Endpoints
+### Authentication
+POST /api/auth/register → Register a new user
 POST /api/auth/login → Login user and return JWT
 
-Habits
+### Habits
 GET /api/habits → Get all habits (Protected)
-
 POST /api/habits → Add a new habit (Protected)
-
 PUT /api/habits/:id → Update a habit (Protected)
-
 DELETE /api/habits/:id → Delete a habit (Protected)
 
-📸 Screens (Current Progress)
-✅ Home Page with Navbar
 
-✅ Register & Login Forms
-
-✅ Protected Dashboard with Habit List
-
-✅ API Integration with MongoDB
-
-🔮 Next Steps
-Add habit progress tracker (streaks/calendar view)
-
-Enhance UI/UX with Tailwind components
-
-Add user profile & settings page
-
-Deploy to Vercel (Frontend) + Render/Heroku (Backend)
-
-👩‍💻 Author
+### 👩‍💻 Author
 Deeksha R H
 
-🤝 Contributing
-Pull requests are welcome! For major changes, please open an issue first to discuss what you’d like to add.
 
-📄 License
+### 📄 License
 This project is licensed under the MIT License
