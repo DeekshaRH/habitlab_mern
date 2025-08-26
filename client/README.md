@@ -1,70 +1,113 @@
-# Getting Started with Create React App
+# 📌 HabitLab – MERN Stack Habit Tracker
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+HabitLab is a **full-stack habit tracking application** built with the MERN stack (MongoDB, Express.js, React, Node.js).  
+It allows users to **register, log in, and manage daily habits** with a simple and intuitive UI.
 
-## Available Scripts
+---
 
-In the project directory, you can run:
+## 🚀 Features
+- 🔐 **User Authentication** – Secure login and signup using JWT.
+- 📊 **Habit Management** – Add, view, update, and delete daily habits.
+- 🖥 **React Frontend** – Responsive UI with React Router and Tailwind CSS.
+- ⚡ **REST API Backend** – Node.js + Express server with MongoDB Atlas.
+- 🔒 **Password Security** – Password hashing using bcrypt.
+- 📂 **Clean Folder Structure** – Organized backend and frontend separation.
 
-### `npm start`
+---
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+## 🛠 Tech Stack
+- **Frontend:** React, Tailwind CSS, Axios, React Router  
+- **Backend:** Node.js, Express.js, Mongoose  
+- **Database:** MongoDB (Atlas)  
+- **Authentication:** JWT + bcrypt  
+- **Package Manager:** npm  
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+---
 
-### `npm test`
+## 📂 Project Structure
+habitlab/
+├── client/ # React frontend
+│ ├── src/
+│ │ ├── components/ # Navbar, UI components
+│ │ ├── pages/ # Home, Login, Register, Dashboard
+│ │ ├── App.js
+│ │ └── index.js
+│ └── package.json
+│
+├── server/ # Node.js backend
+│ ├── controllers/ # authController.js, habitController.js
+│ ├── models/ # User.js, Habit.js
+│ ├── routes/ # auth.js, habit.js
+│ ├── middleware/ # authMiddleware.js
+│ ├── server.js
+│ └── .env
+│
+└── README.md
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
 
-### `npm run build`
+## ⚙️ Setup Instructions
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+### 1. Clone the Repository
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+git clone https://github.com/your-username/habitlab.git
+cd habitlab
+2. Setup Backend
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+cd server
+npm install
+Create a .env file inside server/:
 
-### `npm run eject`
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+PORT=5000
+MONGO_URI=your_mongodb_connection_string
+JWT_SECRET=your_secret_key
+Run the backend:
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+npx nodemon server.js
+3. Setup Frontend
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+cd ../client
+npm install
+npm start
+🌐 API Endpoints
+Authentication
+POST /api/auth/register → Register a new user
 
-## Learn More
+POST /api/auth/login → Login user and return JWT
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+Habits
+GET /api/habits → Get all habits (Protected)
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+POST /api/habits → Add a new habit (Protected)
 
-### Code Splitting
+PUT /api/habits/:id → Update a habit (Protected)
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+DELETE /api/habits/:id → Delete a habit (Protected)
 
-### Analyzing the Bundle Size
+📸 Screens (Current Progress)
+✅ Home Page with Navbar
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+✅ Register & Login Forms
 
-### Making a Progressive Web App
+✅ Protected Dashboard with Habit List
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+✅ API Integration with MongoDB
 
-### Advanced Configuration
+🔮 Next Steps
+Add habit progress tracker (streaks/calendar view)
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+Enhance UI/UX with Tailwind components
 
-### Deployment
+Add user profile & settings page
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+Deploy to Vercel (Frontend) + Render/Heroku (Backend)
 
-### `npm run build` fails to minify
+👩‍💻 Author
+Deeksha R H
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+🤝 Contributing
+Pull requests are welcome! For major changes, please open an issue first to discuss what you’d like to add.
+
+📄 License
+This project is licensed under the MIT License
